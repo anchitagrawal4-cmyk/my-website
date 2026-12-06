@@ -1,0 +1,8 @@
+{
+  "name": "Mahanadi Agro Trading",
+  "description": "B2B agricultural commodity sourcing and bulk trading company in Durg, Chhattisgarh supplying Niger seeds, millets, black rice, tamarind, and botanicals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
